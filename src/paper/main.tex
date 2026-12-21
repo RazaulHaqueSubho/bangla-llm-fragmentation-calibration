@@ -1,4 +1,4 @@
-\documentclass[12pt]{article}
+\documentclass{article}
 
 \usepackage{array}
 \usepackage{float}
@@ -17,13 +17,9 @@
 \usepackage{microtype}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage[english]{babel}
 \usepackage[document]{ragged2e}
-\babelfont[bangla]{rm}{FreeSerif}
 \usepackage{amsmath, amssymb, amsfonts}
-\babelprovide[import, onchar=fonts ids]{bangla}
 \usepackage[backend=biber, style=authoryear, sorting=ynt]{biblatex}
-
 
 \setstretch{1.5}
 \geometry{paper=letterpaper, layout=letterpaper}
@@ -31,6 +27,9 @@
 \begin{document}
 
 \input{sections/authors_and_title/authors_and_title.tex}
+
+\justifying
+
 \input{sections/abstract/abstract.tex}
 \input{sections/introduction/introduction.tex}
 \input{sections/related_work/related_work.tex}
@@ -40,7 +39,9 @@
 \input{sections/conclusion/conclusion.tex}
 \input{sections/contribution/contribution.tex}
 \input{sections/data_and_code_availability/data_and_code_availability.tex}
-\input{sections/references/references.tex}
+
+\printbibliography
+
 \input{sections/appendices/appendices.tex}
 
 \end{document}
