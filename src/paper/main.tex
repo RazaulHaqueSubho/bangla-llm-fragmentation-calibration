@@ -1,0 +1,47 @@
+\documentclass{article}
+
+\usepackage{array}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{lscape}
+\usepackage{authblk}
+\usepackage{comment}
+\usepackage{parskip}
+\usepackage{multirow}
+\usepackage{tabulary}
+\usepackage{tabularx}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[document]{ragged2e}
+\usepackage{amsmath, amssymb, amsfonts}
+\usepackage[backend=biber, style=authoryear, sorting=ynt]{biblatex}
+
+\setstretch{1.5}
+\geometry{paper=letterpaper, layout=letterpaper}
+
+\begin{document}
+
+\input{sections/authors_and_title/authors_and_title.tex}
+
+\justifying
+
+\input{sections/abstract/abstract.tex}
+\input{sections/introduction/introduction.tex}
+\input{sections/related_work/related_work.tex}
+\input{sections/methodology/methodology.tex}
+\input{sections/results/results.tex}
+\input{sections/discussion/discussion.tex}
+\input{sections/conclusion/conclusion.tex}
+\input{sections/contribution/contribution.tex}
+\input{sections/data_and_code_availability/data_and_code_availability.tex}
+
+\printbibliography
+
+\input{sections/appendices/appendices.tex}
+
+\end{document}
